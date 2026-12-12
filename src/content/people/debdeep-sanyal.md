@@ -1,6 +1,6 @@
 ---
 name: Debdeep Sanyal
-who: mentor
+who: the friend who taught me the most
 link: https://www.linkedin.com/in/debdeep-sanyal-18264a211/
 order: 0
 ---

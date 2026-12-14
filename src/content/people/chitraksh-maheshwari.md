@@ -2,7 +2,7 @@
 name: Chitraksh Maheshwari
 who: the friend i adopted
 link: https://www.linkedin.com/in/chitraksh-maheshwari-27aa47258/
-order: 4
+order: 5
 ---
 to try to sum up chitraksh would lend itself into being a pretty long post. there are a lot of reasons i believe he has a lot of potential, but the most important is easily the fact that he doesn't sit around on his laurels. he is always ideating something, or building something, or finding something worth doing. the same is true of all names on this tab to be truthful, but in him I have seen it consistently since he was a wee little freshman.   
   
